@@ -1,0 +1,13 @@
+{
+  "description": "Amar AI Creator - Professional New Year greeting website and creative portfolio",
+  "domain": "owns.it.com",
+  "subdomain": "amar-ai-creator.domain.json",
+  "owner": {
+    "repo": "https://github.com/zamar6303-svg/amar-ai-creator-new-year-2027",
+    "email": "amaraicreator3@gmail.com"
+  },
+  "record": {
+    "CNAME": "zamar6303-svg.github.io"
+  },
+  "proxied": false
+}
